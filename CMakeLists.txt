@@ -117,6 +117,13 @@ elseif(UNIX)
 endif()
 
 include(CPack)
-add_subdirectory(cmake)
+
+# The package export needs an installed Paho C; skip it when Paho C is built in the same tree.
+if(TARGET PahoMqttC::PahoMqttC)
+    get_target_property(_paho_c_aliased PahoMqttC::PahoMqttC ALIASED_TARGET)
+endif()
+if(NOT _paho_c_aliased)
+    add_subdirectory(cmake)
+endif()
 
 
