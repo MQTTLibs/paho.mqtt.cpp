@@ -1,3 +1,5 @@
+> MQTTLibs collection copy: see [upstream and collection notes](MQTTLIBS.md) for provenance and companion tools.
+
 # Eclipse Paho MQTT C++ Client Library
 
 [![Build Status](https://travis-ci.org/eclipse/paho.mqtt.cpp.svg?branch=master)](https://travis-ci.org/eclipse/paho.mqtt.cpp)
